@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "net.vibesprings/vibesprings",
+  "title": "Vibe Springs",
+  "description": "Pay-per-use data and intelligence tools for AI agents: weather forecasts, outdoor delay risk, FX rates, crypto prices and news, DeFi yields, gas oracles, wallet intelligence, on-chain risk reports, monitoring watches, and x402 merchant analytics. No API keys or accounts — paid tools settle per call in USDC on Base via the x402 protocol.",
+  "version": "1.0.0",
+  "websiteUrl": "https://vibesprings.net/for-agents",
+  "repository": {
+    "url": "https://github.com/chrispy90/vibesprings-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://vibesprings.net/mcp"
+    }
+  ]
+}
