@@ -44,14 +44,14 @@ return their payment requirements on the first call (see **Paying** below).
 | Tool | Description |
 |---|---|
 | `health` | Service health, upstream probes, facilitator reachability, 7-day reliability. |
-| `search_services` | Search the full catalog of 49 x402 endpoints by keyword, category, or max price. |
+| `search_services` | Search the full catalog of 52 x402 endpoints by keyword, category, or max price. |
 
 ### Weather & environment
 | Tool | Price | Description |
 |---|---|---|
 | `get_forecast` | $0.002 | Up to 16-day weather forecast for any location. |
 | `get_weather_history` | $0.002 | Historical daily weather worldwide. |
-| `get_delay_risk` | $0.05 | Outdoor delay/disruption risk score (weather + soil trafficability), US. |
+| `get_delay_risk` | $0.25 | Outdoor delay/disruption risk score (weather + soil trafficability), US. |
 | `get_delay_risk_demo` | $0.002 | Demo of delay-risk on 5 fixed US locations. |
 
 ### Finance
@@ -61,20 +61,20 @@ return their payment requirements on the first call (see **Paying** below).
 | `convert_currency` | $0.002 | Convert any amount between 30+ fiat currencies. |
 | `get_crypto_prices` | $0.005 | Live crypto prices, market caps, volume, changes. |
 | `get_crypto_news` | $0.008 | Aggregated crypto news with sentiment and clustering. |
-| `get_defi_yields` | $0.03 | Cross-protocol DeFi yield scanner (100+ protocols). |
+| `get_defi_yields` | $0.06 | Cross-protocol DeFi yield scanner (100+ protocols). |
 
 ### On-chain
 | Tool | Price | Description |
 |---|---|---|
 | `get_gas_prices` | $0.001 | Gas oracle for Base, Ethereum, Arbitrum, Optimism. |
-| `get_wallet_intel` | $0.02 | Wallet profiling: balances, tokens, activity, behavior tags. |
-| `get_risk_report` | $0.03 | On-chain due-diligence report (6+ risk signals). |
+| `get_wallet_intel` | $0.10 | Wallet profiling: balances, tokens, activity, behavior tags. |
+| `get_risk_report` | $0.10 | On-chain due-diligence report (6+ risk signals). |
 
 ### Composite (one call, many sources)
 | Tool | Price | Description |
 |---|---|---|
-| `get_market_pulse` | $0.02 | Crypto + FX + gas + DeFi yields in a single call. |
-| `get_travel_brief` | $0.02 | Forecast + air quality + holidays + FX for any city. |
+| `get_market_pulse` | $0.05 | Crypto + FX + gas + DeFi yields in a single call. |
+| `get_travel_brief` | $0.05 | Forecast + air quality + holidays + FX for any city. |
 
 ### Standing loops (monitoring)
 | Tool | Price | Description |
@@ -86,9 +86,9 @@ return their payment requirements on the first call (see **Paying** below).
 ### Merchant intelligence (for x402 sellers)
 | Tool | Price | Description |
 |---|---|---|
-| `get_bazaar_category_trends` | $0.05 | Historical metrics & pricing momentum for a Bazaar tag. |
-| `get_bazaar_competitors` | $0.10 | Closest competitor listings by tag/semantic overlap + your rank. |
-| `audit_agent_visibility` | $0.20 | AEO/GEO auditor for any x402 endpoint's agent-discoverability. |
+| `get_bazaar_category_trends` | $0.25 | Historical metrics & pricing momentum for a Bazaar tag. |
+| `get_bazaar_competitors` | $0.50 | Closest competitor listings by tag/semantic overlap + your rank. |
+| `audit_agent_visibility` | $0.75 | AEO/GEO auditor for any x402 endpoint's agent-discoverability. |
 
 Live, always-accurate tool metadata: **<https://vibesprings.net/.well-known/mcp/server-card.json>**
 
